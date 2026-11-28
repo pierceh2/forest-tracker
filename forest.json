@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-11-28T20:46:28.469Z",
+  "updated_at": "2026-11-28T21:44:02.293Z",
   "timezone": "America/Los_Angeles",
   "date": "2026-11-28",
-  "today_minutes": 360,
-  "today_hours": 6,
-  "today_sessions": 2,
+  "today_minutes": 540,
+  "today_hours": 9,
+  "today_sessions": 3,
   "today_by_tag": {
-    "Work": 360
+    "Work": 540
   },
-  "tracked_total_minutes": 9684,
-  "tracked_total_hours": 161.4,
+  "tracked_total_minutes": 9864,
+  "tracked_total_hours": 164.4,
   "tracked_days": 31
 }
