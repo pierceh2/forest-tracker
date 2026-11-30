@@ -201,10 +201,10 @@
     }
   },
   "2026-11-29": {
-    "minutes": 720,
-    "sessions": 4,
+    "minutes": 820,
+    "sessions": 5,
     "by_tag": {
-      "Work": 720
+      "Work": 820
     }
   }
 }
