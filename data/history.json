@@ -220,8 +220,10 @@
     "by_tag": {}
   },
   "2026-12-02": {
-    "minutes": 0,
-    "sessions": 0,
-    "by_tag": {}
+    "minutes": 180,
+    "sessions": 1,
+    "by_tag": {
+      "Work": 180
+    }
   }
 }
