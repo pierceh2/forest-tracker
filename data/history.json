@@ -241,10 +241,10 @@
     }
   },
   "2026-12-05": {
-    "minutes": 180,
-    "sessions": 1,
+    "minutes": 360,
+    "sessions": 2,
     "by_tag": {
-      "Unset": 180
+      "Unset": 360
     }
   }
 }
