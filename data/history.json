@@ -255,8 +255,10 @@
     }
   },
   "2026-12-07": {
-    "minutes": 0,
-    "sessions": 0,
-    "by_tag": {}
+    "minutes": 360,
+    "sessions": 2,
+    "by_tag": {
+      "Unset": 360
+    }
   }
 }
