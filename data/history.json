@@ -302,5 +302,10 @@
     "by_tag": {
       "Unset": 91
     }
+  },
+  "2026-12-14": {
+    "minutes": 0,
+    "sessions": 0,
+    "by_tag": {}
   }
 }
