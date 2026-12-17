@@ -1,12 +1,14 @@
 {
-  "updated_at": "2026-12-17T18:18:40.725Z",
+  "updated_at": "2026-12-17T23:15:09.213Z",
   "timezone": "America/Los_Angeles",
   "date": "2026-12-17",
-  "today_minutes": 0,
-  "today_hours": 0,
-  "today_sessions": 0,
-  "today_by_tag": {},
-  "tracked_total_minutes": 15853,
-  "tracked_total_hours": 264.22,
+  "today_minutes": 360,
+  "today_hours": 6,
+  "today_sessions": 2,
+  "today_by_tag": {
+    "Unset": 360
+  },
+  "tracked_total_minutes": 16213,
+  "tracked_total_hours": 270.22,
   "tracked_days": 50
 }
