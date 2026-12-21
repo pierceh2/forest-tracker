@@ -349,8 +349,10 @@
     }
   },
   "2026-12-21": {
-    "minutes": 0,
-    "sessions": 0,
-    "by_tag": {}
+    "minutes": 44,
+    "sessions": 1,
+    "by_tag": {
+      "Unset": 44
+    }
   }
 }
