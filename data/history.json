@@ -342,10 +342,10 @@
     "by_tag": {}
   },
   "2026-12-20": {
-    "minutes": 98,
-    "sessions": 1,
+    "minutes": 176,
+    "sessions": 2,
     "by_tag": {
-      "Unset": 98
+      "Unset": 176
     }
   }
 }
