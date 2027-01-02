@@ -411,5 +411,10 @@
     "minutes": 0,
     "sessions": 0,
     "by_tag": {}
+  },
+  "2027-01-02": {
+    "minutes": 0,
+    "sessions": 0,
+    "by_tag": {}
   }
 }
